@@ -1,0 +1,18 @@
+{
+  "name": "tox",
+  "version": "1.0.0",
+  "title": "مكتبة tox للغة APL",
+  "description": "أتمتة الاختبار على بيئات متعددة. كلمات عربية للغة APL تلف حزمة tox.",
+  "entry": "tox_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tox"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tox"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tox"
+}
